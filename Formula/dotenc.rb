@@ -1,26 +1,26 @@
 class Dotenc < Formula
   desc "Git-native encrypted environments powered by your SSH keys"
   homepage "https://github.com/dotenc/dotenc"
-  version "0.15.6"
+  version "0.15.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dotenc/dotenc/releases/download/v0.15.6/dotenc-darwin-arm64.tar.gz"
-      sha256 "7a7a5b6a4c35ebb8b54d3785084cf2273303cdc8fad4279d57cc5cb1b826c62f"
+      url "https://github.com/dotenc/dotenc/releases/download/v0.15.7/dotenc-darwin-arm64.tar.gz"
+      sha256 "5ab77341f1aa90b6cd744c29ba22f91e2e056686963fda9210263310d41c6ee0"
     else
-      url "https://github.com/dotenc/dotenc/releases/download/v0.15.6/dotenc-darwin-x64.tar.gz"
-      sha256 "e22e5975b053603e4b8eeee384f9663d7d13aa8649c0a2df2796b60f7877fb98"
+      url "https://github.com/dotenc/dotenc/releases/download/v0.15.7/dotenc-darwin-x64.tar.gz"
+      sha256 "4589b4dc4a66a36f6d66447260c4af340137b5e401be4bc9454bd4b4a54d7bf5"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/dotenc/dotenc/releases/download/v0.15.6/dotenc-linux-arm64.tar.gz"
-      sha256 "920716cc4b5a7dec322f20908ce13c93d36008510e2683e3f340f8e73ffbacb0"
+      url "https://github.com/dotenc/dotenc/releases/download/v0.15.7/dotenc-linux-arm64.tar.gz"
+      sha256 "5394d250681075ce89ba39e6ad9d57bce01c3ef45465ca997d502ff66d6204ea"
     else
-      url "https://github.com/dotenc/dotenc/releases/download/v0.15.6/dotenc-linux-x64.tar.gz"
-      sha256 "b4d64ad2cfc6e30e4a01740d85e287cb0b5b77e2f927745f2b74fa541a323a0a"
+      url "https://github.com/dotenc/dotenc/releases/download/v0.15.7/dotenc-linux-x64.tar.gz"
+      sha256 "c371cb83974d73906062c223e172bbeac2c5b7d0d038721231ff8049e99985e6"
     end
   end
 
